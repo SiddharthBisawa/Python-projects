@@ -1,0 +1,28 @@
+from tkinter import *
+
+
+root = Tk()
+root.title("Registration")
+root.geometry("400x400")
+root.config(bg="violet")
+
+
+lab1 = Label(text="username")
+lab1.place(x=30,y=50)
+lab1.config(bg="violet",font= ("bold",15))
+lab2 = Label(text="password")
+lab2.place(x=30,y=100)
+lab2.config(bg="violet",font=("bold",15))
+lab3 = Label(text="Email")
+lab3.place(x=30,y=150)
+lab3.config(bg="violet",font=("bold",15))
+box1 = Entry()
+box1.place(x=150,y=55)
+box2 = Entry()
+box2.place(x=150,y=105)
+box3 = Entry()
+box3.place(x=150,y=155)
+but1 = Button(text="Register")
+but1.place(x=180,y=210)
+
+root.mainloop()
